@@ -56,7 +56,7 @@ export const courses: Course[] = [
         summary: 'A short checklist for helping a friend or family member with the same tasks.',
       },
     ],
-    image: '/img/learning-online.jpg',
+    image: `${import.meta.env.BASE_URL}img/learning-online.jpg`,
     featured: true,
   },
   {
@@ -108,7 +108,7 @@ export const courses: Course[] = [
         summary: 'First calls, account recovery and where to report fraud in India.',
       },
     ],
-    image: '/img/meeting.jpg',
+    image: `${import.meta.env.BASE_URL}img/meeting.jpg`,
     featured: true,
   },
   {
@@ -160,7 +160,7 @@ export const courses: Course[] = [
         summary: 'Requests for remote access, fake refunds and "scan this to receive" scams.',
       },
     ],
-    image: '/img/library.jpg',
+    image: `${import.meta.env.BASE_URL}img/library.jpg`,
   },
   {
     id: 'computer-basics',
@@ -217,7 +217,7 @@ export const courses: Course[] = [
         summary: 'Safe restarting, checking cables and knowing when to ask for help.',
       },
     ],
-    image: '/img/classroom.jpg',
+    image: `${import.meta.env.BASE_URL}img/classroom.jpg`,
     featured: true,
   },
   {
@@ -275,7 +275,7 @@ export const courses: Course[] = [
         summary: 'Fit to one page, freeze headings and export a PDF.',
       },
     ],
-    image: '/img/hero-table.jpg',
+    image: `${import.meta.env.BASE_URL}img/hero-table.jpg`,
   },
   {
     id: 'internet-and-email',
@@ -326,7 +326,7 @@ export const courses: Course[] = [
         summary: 'File sizes, naming, and a short guide to tone.',
       },
     ],
-    image: '/img/hero-table.jpg',
+    image: `${import.meta.env.BASE_URL}img/hero-table.jpg`,
   },
   {
     id: 'public-speaking',
@@ -377,7 +377,7 @@ export const courses: Course[] = [
         summary: 'Record a two-minute talk and review it with a checklist.',
       },
     ],
-    image: '/img/workshop.jpg',
+    image: `${import.meta.env.BASE_URL}img/workshop.jpg`,
   },
   {
     id: 'clear-emails',
@@ -422,7 +422,7 @@ export const courses: Course[] = [
         summary: 'An editing checklist you can use in under a minute.',
       },
     ],
-    image: '/img/library.jpg',
+    image: `${import.meta.env.BASE_URL}img/library.jpg`,
   },
   {
     id: 'everyday-english',
@@ -473,7 +473,7 @@ export const courses: Course[] = [
         summary: 'Three short role-plays to try with a partner.',
       },
     ],
-    image: '/img/classroom.jpg',
+    image: `${import.meta.env.BASE_URL}img/classroom.jpg`,
   },
   {
     id: 'household-budgeting',
@@ -518,7 +518,7 @@ export const courses: Course[] = [
         summary: 'A one-page budget for irregular income, plus an emergency buffer.',
       },
     ],
-    image: '/img/meeting.jpg',
+    image: `${import.meta.env.BASE_URL}img/meeting.jpg`,
   },
   {
     id: 'savings-and-loans',
@@ -569,7 +569,7 @@ export const courses: Course[] = [
         summary: 'How much to keep aside and where to keep it accessible.',
       },
     ],
-    image: '/img/library.jpg',
+    image: `${import.meta.env.BASE_URL}img/library.jpg`,
   },
   {
     id: 'waste-segregation',
@@ -614,7 +614,7 @@ export const courses: Course[] = [
         summary: 'Greens, browns, air and moisture in a simple home setup.',
       },
     ],
-    image: '/img/garden.jpg',
+    image: `${import.meta.env.BASE_URL}img/garden.jpg`,
   },
   {
     id: 'water-smart-homes',
@@ -659,7 +659,7 @@ export const courses: Course[] = [
         summary: 'A shareable checklist for a building or street.',
       },
     ],
-    image: '/img/garden.jpg',
+    image: `${import.meta.env.BASE_URL}img/garden.jpg`,
   },
   {
     id: 'small-local-business',
@@ -710,7 +710,7 @@ export const courses: Course[] = [
         summary: 'Put your customer, offer, costs and next steps on one page.',
       },
     ],
-    image: '/img/hero-table.jpg',
+    image: `${import.meta.env.BASE_URL}img/hero-table.jpg`,
   },
   {
     id: 'selling-online',
@@ -761,7 +761,7 @@ export const courses: Course[] = [
         summary: 'Simple policies that protect both buyer and seller.',
       },
     ],
-    image: '/img/workshop.jpg',
+    image: `${import.meta.env.BASE_URL}img/workshop.jpg`,
   },
   {
     id: 'first-aid-basics',
@@ -812,7 +812,7 @@ export const courses: Course[] = [
         summary: 'Warning signs that should never wait.',
       },
     ],
-    image: '/img/community.jpg',
+    image: `${import.meta.env.BASE_URL}img/community.jpg`,
     note: 'This is an awareness course, not a certified first-aid qualification. Always follow local emergency guidance.',
   },
   {
@@ -858,7 +858,7 @@ export const courses: Course[] = [
         summary: 'When to pick, and how to save seeds for the next season.',
       },
     ],
-    image: '/img/garden.jpg',
+    image: `${import.meta.env.BASE_URL}img/garden.jpg`,
   },
   {
     id: 'home-repairs',
@@ -903,7 +903,7 @@ export const courses: Course[] = [
         summary: 'Gas, structural and high-voltage work that is not a DIY job.',
       },
     ],
-    image: '/img/workshop.jpg',
+    image: `${import.meta.env.BASE_URL}img/workshop.jpg`,
   },
   {
     id: 'community-digital-trainer',
@@ -954,10 +954,14 @@ export const courses: Course[] = [
         summary: 'A simple checklist and a respectful check-in habit.',
       },
     ],
-    image: '/img/hero-learning.jpg',
+    image: `${import.meta.env.BASE_URL}img/hero-learning.jpg`,
   },
 ]
 
 export const courseById = Object.fromEntries(
   courses.map((course) => [course.id, course]),
 ) as Record<string, Course>
+
+
+
+

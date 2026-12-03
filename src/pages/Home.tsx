@@ -119,7 +119,7 @@ export function Home() {
             <div className="relative mx-auto max-w-md lg:ml-0">
               <div className="border border-forest-900/15 bg-paper p-1.5 shadow-soft">
                 <img
-                  src="/img/hero-learning.jpg"
+                  src={`${import.meta.env.BASE_URL}img/hero-learning.jpg`}
                   alt="Two adult learners working through a lesson together at a table"
                   className="image-warm aspect-[4/5] w-full object-cover"
                   width={640}
@@ -128,7 +128,7 @@ export function Home() {
               </div>
               <div className="absolute -bottom-7 -left-3 hidden w-[47%] border border-forest-900/15 bg-paper p-1.5 shadow-lift sm:block lg:-left-8">
                 <img
-                  src="/img/hero-table.jpg"
+                  src={`${import.meta.env.BASE_URL}img/hero-table.jpg`}
                   alt="A small group learning together around a shared laptop"
                   className="image-warm aspect-[4/3] w-full object-cover"
                   width={480}
@@ -414,7 +414,7 @@ export function Home() {
               <figure>
                 <div className="border border-forest-900/15 bg-paper p-2 shadow-soft">
                   <img
-                    src="/img/community.jpg"
+                    src={`${import.meta.env.BASE_URL}img/community.jpg`}
                     alt="Community members of different ages learning together around a table"
                     className="image-warm aspect-[5/4] w-full object-cover"
                     width={800}
@@ -547,3 +547,6 @@ export function Home() {
     </>
   )
 }
+
+
+

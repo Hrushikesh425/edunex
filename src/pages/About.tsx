@@ -111,7 +111,7 @@ export function About() {
               <figure>
                 <div className="border border-forest-900/15 bg-cream p-1.5 shadow-soft">
                   <img
-                    src="/img/library.jpg"
+                    src={`${import.meta.env.BASE_URL}img/library.jpg`}
                     alt="A learner reading at a table in a quiet library"
                     className="image-warm aspect-[4/5] w-full object-cover"
                     width={640}
@@ -232,7 +232,7 @@ export function About() {
               <figure>
                 <div className="border border-forest-900/15 bg-paper p-2 shadow-soft">
                   <img
-                    src="/img/community.jpg"
+                    src={`${import.meta.env.BASE_URL}img/community.jpg`}
                     alt="People of different ages sharing a table and learning from one another"
                     className="image-warm aspect-[5/4] w-full object-cover"
                     width={800}
@@ -506,3 +506,6 @@ export function About() {
     </>
   )
 }
+
+
+
