@@ -1,0 +1,117 @@
+import type { EventItem } from '../types'
+
+export const events: EventItem[] = [
+  {
+    id: 'digital-saturday',
+    title: 'Digital Saturday: One-to-One Smartphone Help',
+    date: '2026-12-12T10:00:00',
+    endTime: '12:30 PM',
+    mode: 'In person',
+    location: 'Community library hall, Kochi',
+    host: 'EduNex learning circle',
+    categoryId: 'digital-literacy',
+    description:
+      'Bring one question about your phone or laptop. Volunteers sit with you for twenty minutes, help you complete the task and write down the steps.',
+    agenda: [
+      '10:00 — Welcome and a short demonstration',
+      '10:20 — One-to-one help at small tables',
+      '12:00 — Open questions and a shared tea break',
+    ],
+    audience: 'Adults of every age, especially first-time smartphone users',
+  },
+  {
+    id: 'story-circle',
+    title: 'Intergenerational Story Circle',
+    date: '2026-12-19T16:00:00',
+    endTime: '5:30 PM',
+    mode: 'Online',
+    location: 'Video session link shared after registration',
+    host: 'EduNex learning circle',
+    categoryId: 'communication',
+    description:
+      'A gentle online gathering where elders share a story from their neighbourhood and younger participants respond with a short written piece.',
+    agenda: [
+      '16:00 — Welcome and listening agreements',
+      '16:10 — Three invited stories, ten minutes each',
+      '17:00 — Small-group reflection',
+      '17:20 — Closing round',
+    ],
+    audience: 'Anyone aged 15 and above who enjoys listening and telling stories',
+  },
+  {
+    id: 'budgeting-workshop',
+    title: 'Household Budgeting Workshop',
+    date: '2027-01-10T11:00:00',
+    endTime: '1:00 PM',
+    mode: 'In person',
+    location: 'Ward community centre, Pune',
+    host: 'EduNex learning circle',
+    categoryId: 'financial',
+    description:
+      'Build a one-page monthly budget with a facilitator, using realistic numbers from your own household. Notebooks and printed worksheets provided.',
+    agenda: [
+      '11:00 — Why budgets fail, and a simple method',
+      '11:30 — Tracking income and fixed costs',
+      '12:15 — Needs, wants and trade-offs',
+      '12:45 — Questions and next steps',
+    ],
+    audience: 'Adults managing a household budget, including irregular income',
+  },
+  {
+    id: 'waste-walk',
+    title: 'Waste Segregation Walk & Workshop',
+    date: '2027-01-17T08:00:00',
+    endTime: '10:00 AM',
+    mode: 'In person',
+    location: 'Besant Nagar beach entrance, Chennai',
+    host: 'EduNex learning circle',
+    categoryId: 'environment',
+    description:
+      'A short neighbourhood walk to observe where waste collects, followed by a hands-on session on setting up three-bin segregation at home.',
+    agenda: [
+      '08:00 — Walk and observation',
+      '08:45 — Sorting demonstration',
+      '09:15 — Making a home bin plan',
+      '09:45 — Local collection questions',
+    ],
+    audience: 'Residents, apartment committees and school groups with an adult',
+  },
+  {
+    id: 'skill-swap-sunday',
+    title: 'Skill Swap Sunday',
+    date: '2027-01-24T15:00:00',
+    endTime: '6:00 PM',
+    mode: 'In person',
+    location: 'Community hall, Bengaluru',
+    host: 'EduNex learning circle',
+    categoryId: 'entrepreneurship',
+    description:
+      'Teach something for twenty minutes, learn something for twenty minutes. Sessions include phone photography, basic stitching, pricing and simple forms.',
+    agenda: [
+      '15:00 — Meet-and-share round',
+      '15:30 — First teaching circle',
+      '16:30 — Tea and open tables',
+      '17:00 — Second teaching circle',
+    ],
+    audience: 'Adults with a practical skill to share or a question to ask',
+  },
+  {
+    id: 'repair-cafe',
+    title: 'Young Makers, Older Mentors: Repair Café',
+    date: '2027-02-07T10:30:00',
+    endTime: '1:00 PM',
+    mode: 'In person',
+    location: 'Vocational training centre, Hyderabad',
+    host: 'EduNex learning circle',
+    categoryId: 'practical',
+    description:
+      'Bring a small household item that needs attention. Older volunteers guide small teams through safe diagnosis and simple repairs.',
+    agenda: [
+      '10:30 — Safety briefing and tool table',
+      '11:00 — Diagnosis in pairs',
+      '11:45 — Guided repairs',
+      '12:45 — What we learned and what needs a professional',
+    ],
+    audience: 'Young people aged 16+ and older volunteers with practical experience',
+  },
+]
